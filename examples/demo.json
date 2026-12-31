@@ -1,0 +1,11 @@
+{
+  "candidate": {
+    "verified_skills": ["Python", "REST APIs", "Postgres", "Docker"]
+  },
+  "job": {
+    "title": "Junior Backend Engineer",
+    "company": "Example Company (synthetic)",
+    "required_skills": ["Python", "PostgreSQL", "REST API"],
+    "preferred_skills": ["Docker", "Redis"]
+  }
+}

@@ -1,0 +1,5 @@
+[
+  {"source":"Example Board A","source_id":"job-001","url":"https://example.com/jobs/001?utm_source=demo","company":"Example Ltd","title":"Junior AI Engineer","location":"Example City"},
+  {"source":"Example Board A","source_id":"job-001","url":"https://example.com/jobs/001","company":"Example Ltd","title":"Junior AI Engineer","location":"Example City"},
+  {"source":"Example Board B","source_id":"listing-42","url":"https://example.org/jobs/42","company":"Example Ltd","title":"Junior AI Engineer","location":"Example City"}
+]
